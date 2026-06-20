@@ -1,5 +1,12 @@
- # 💫 About Me:
-🔭 I’m currently working on personal projects and strengthening my software development skills<br><br>👯 I’m looking to collaborate on AI, Machine Learning, and Open Source<br><br>🤝 I’m looking for help with Modern AI frameworks<br><br>🌱 I’m currently learning Python, Generative AI, Backend Development<br><br>💬 Ask me about C++, Python, DSA, and Problem Solving<br><br>⚡ Fun fact: I enjoy turning ideas into working applications.
+ <h1 align="center">Hi 👋, I'm Pranav</h1>
+
+<h3 align="center">
+AI & Software Developer | C++ | Python | Generative AI | Building AI for Education
+</h3>
+
+<p align="center">
+Passionate about building AI-powered applications, solving DSA problems, and creating tools that make learning smarter.
+</p>
 
 
 ## 🌐 Socials:
