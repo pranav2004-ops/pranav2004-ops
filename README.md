@@ -28,5 +28,5 @@
 
 ### Coding Profiles
 
-- **620+ DSA problems solved** across LeetCode (480+) and CodeChef (140+)
+- **600+ DSA problems solved** across LeetCode (500+) and CodeChef (140+)
 - **2-Star Coder** on CodeChef (best contest rank **756** in Starters 268)
