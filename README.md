@@ -1,31 +1,32 @@
- <h1 align="center">Hi 👋, I'm Pranav</h1>
-
-<h3 align="center">
-AI & Software Developer | C++ | Python | Generative AI | Building AI for Education
-</h3>
-
+<h1 align="center">Hi, I'm Pranav Prasoon</h1>
 <p align="center">
-Passionate about building AI-powered applications, solving DSA problems, and creating tools that make learning smarter.
+  <strong>B.Tech CSE @ IIIT Nagpur (2024–2028)</strong> · Multi-Agent AI & Full-Stack Engineer
 </p>
 
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/pranavprasoon18) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto: jeeprime881@gmail.com) 
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=pranav2004-ops&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=pranav2004-ops&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=pranav2004-ops&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=pranav2004-ops&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<p align="center">
+  <a href="https://www.linkedin.com/in/pranavprasoon18/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:jeeprime881@gmail.com"><img src="https://img.shields.io/badge/Email-jeeprime881%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=pranav2004-ops&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### Featured Projects
+
+| Project | Focus | Stack | Links |
+| --- | --- | --- | --- |
+| **[SignalBrief](https://github.com/pranav2004-ops/signalbrief)** | Evidence-backed industry intelligence agent (4 subagents, 13 tools, atomic SQLite claim lineage, 10/10 vs 0/10 benchmark) | TypeScript, Next.js, React, SQLite, PyMuPDF, OpenRouter | [Repo](https://github.com/pranav2004-ops/signalbrief) |
+| **[FinShield-AI](https://github.com/pranav2004-ops/FinShield-AI)** | AML & mule-account intelligence platform (11 forensic signals, 405K txns / 627K accounts in ~4.5s, 296 tests) | React, Node.js, Express, PostgreSQL, Docker, Gemini API | [Repo](https://github.com/pranav2004-ops/FinShield-AI) · [Live](https://fin-shield-ai-gamma.vercel.app/) |
+| **[OutreachIQ](https://github.com/pranav2004-ops/OutreachIQ)** | 5-agent B2B sales email generator with self-review grounding loop & 0–100 lead scoring | Python, FastAPI, Streamlit, Llama 3.3 70B (Groq), Tavily, SQLite | [Repo](https://github.com/pranav2004-ops/OutreachIQ) |
+| **[TradeX](https://github.com/pranav2004-ops/TradeX-Trading-Platform)** | Full-stack paper trading platform (-30% API latency via 20s batching, limit-order scheduler) | React, Node.js, Express, MongoDB Atlas, Tailwind CSS | [Repo](https://github.com/pranav2004-ops/TradeX-Trading-Platform) · [Live](https://trade-x-trading-platform-beta.vercel.app/) |
+
+### Tech Stack
+
+- **Languages:** Python, TypeScript, JavaScript, C++
+- **Web / Backend:** Next.js, React, Node.js, Express.js, FastAPI, PostgreSQL, MongoDB, SQLite, REST APIs, JWT
+- **AI / ML:** PyTorch, Scikit-Learn, LangChain, Agentic AI, Multi-Agent Systems, RAG, Gemini API
+- **Tools & Testing:** Git, Docker, Vercel, Streamlit, Pytest, Vitest
+
+### Coding Profiles
+
+- **620+ DSA problems solved** across LeetCode (480+) and CodeChef (140+)
+- **2-Star Coder** on CodeChef (best contest rank **756** in Starters 268)
